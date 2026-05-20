@@ -1,1 +1,2 @@
-pygame>=2.0.0
+# Tidak perlu dependency eksternal.
+# Aplikasi memakai Tkinter bawaan Python desktop.

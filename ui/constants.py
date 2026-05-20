@@ -1,0 +1,14 @@
+CANVAS_WIDTH = 980
+CANVAS_HEIGHT = 620
+WHITE = "#ffffff"
+BLACK = "#000000"
+DARK = "#111827"
+PANEL = "#1f2937"
+PANEL_2 = "#374151"
+PANEL_3 = "#4b5563"
+ACCENT = "#38bdf8"
+ACCENT_2 = "#a78bfa"
+TEXT = "#f9fafb"
+MUTED = "#cbd5e1"
+AXIS = "#94a3b8"
+DANGER = "#fb7185"
